@@ -1,0 +1,79 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #eef2f6;
+    color: #1e293b;
+    padding: 24px 16px;
+  }
+  
+  .encabezado {
+    max-width: 1200px;
+    margin: 0 auto 24px auto;
+    padding: 20px;
+    background-color: #1b365d;
+    color: #ffffff;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(27, 54, 93, 0.15);
+  }
+  
+  .encabezado h1 {
+    font-size: 1.75rem;
+  }
+  
+  /* Aqui pusimos movil menos de 768px a 1 columna */
+  .cuadricula-personas {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  
+  .tarjeta-persona {
+    background-color: #ffffff;
+    padding: 22px 16px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 1rem;
+    font-weight: 600;
+    box-shadow: 0 3px 10px rgba(15, 23, 42, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+  }
+  
+  .tarjeta-persona:hover {
+    transform: translateY(-4px);
+    background-color: #f8fafc;
+    box-shadow: 0 8px 18px rgba(15, 23, 42, 0.14);
+  }
+  
+  .pie-pagina {
+    max-width: 1200px;
+    margin: 28px auto 0 auto;
+    padding: 16px;
+    background-color: #ffffff;
+    color: #334155;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 0.95rem;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+  }
+  
+  /* Aqui tenemos tableta desde 768px hasta 1023px de 2 columnas */
+  @media (min-width: 768px) and (max-width: 1023px) {
+    .cuadricula-personas {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+  
+  /* Aqui tenemos computadora 1024px de 4 columnas */
+  @media (min-width: 1024px) {
+    .cuadricula-personas {
+      grid-template-columns: repeat(4, 1fr);
+    }
+  }
